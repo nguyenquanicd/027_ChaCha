@@ -4,9 +4,9 @@ Do not edit these files by hand (rule R-073). Change the workbook and run `vlsit
 
 | Item | Value |
 |---|---|
-| Generator | C:\HQuan\102_MyGithub\APB-CSR-Generator\CSR_Generation.py |
+| Generator | ../APB-CSR-Generator/CSR_Generation.py |
 | Generator commit | 7d2949b |
-| Workbook | C:\HQuan\102_MyGithub\VLSIT_OPEN_IP_CORE\027_ChaCha\spec\VLSIT_CHACHA_CSR.xlsx |
+| Workbook | spec/VLSIT_CHACHA_CSR.xlsx |
 | Workbook SHA-256 | ee048f3c772604883e6189dbe5ce5f3b5ddb81ccdb3fdacb89b2c112fcaf6b94 |
 | Sheet | ASYNC_CSR |
 | Module | m_vlsit_csr_chacha |

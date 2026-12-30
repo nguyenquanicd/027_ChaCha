@@ -1,5 +1,5 @@
 {
-  "spec": "C:\\HQuan\\102_MyGithub\\VLSIT_OPEN_IP_CORE\\027_ChaCha\\spec\\VLSIT_CHACHA_HDS.md",
+  "spec": "spec/VLSIT_CHACHA_HDS.md",
   "front_matter": {
     "document_type": "asic_ip_design_specification",
     "document_id": "CHACHA-SPEC",

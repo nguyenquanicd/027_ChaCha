@@ -1,5 +1,5 @@
 {
-  "report": "C:\\HQuan\\102_MyGithub\\VLSIT_OPEN_IP_CORE\\027_ChaCha\\review\\REVIEW_CHACHA.md",
+  "report": "review/REVIEW_CHACHA.md",
   "findings": [
     {
       "id": "F-001",

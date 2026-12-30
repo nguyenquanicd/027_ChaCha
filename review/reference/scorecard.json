@@ -1,6 +1,6 @@
 {
  "ip": "m_chacha_top",
- "reviewed_spec": "C:\\HQuan\\102_MyGithub\\VLSIT_OPEN_IP_CORE\\027_ChaCha\\spec\\VLSIT_CHACHA_HDS.md",
+ "reviewed_spec": "spec/VLSIT_CHACHA_HDS.md",
  "date": "2026-11-24",
  "areas": [
   {
